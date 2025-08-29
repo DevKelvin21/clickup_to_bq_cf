@@ -1,0 +1,77 @@
+[
+  {
+    "name": "task_id",
+    "type": "STRING",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "team_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "list_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "task_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "task_url",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "date_created",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "due_date",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "appointment_type_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "appointment_type_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "appointment_type_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "isa",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "isa_source",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "isa_option_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "isa_option_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  }
+]
